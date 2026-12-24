@@ -50,6 +50,8 @@
       
     
     
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -264,6 +266,26 @@
 
       </a>
     </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../china/videos/" class="md-tabs__link">
+          
+  
+  
+  Life in China
+
+        </a>
+      </li>
+    
   
 
       
@@ -711,90 +733,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../notes/3dgs/vanilla-3dgs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Vanilla 3DGS
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../notes/3dgs/feature-3dgs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature 3DGS
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../notes/3dgs/comparison.md" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Vanilla vs. Feature 3DGS
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -921,6 +859,121 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Life in China
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Life in China
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../china/videos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Useful Videos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../china/products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recommended Products
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -1032,9 +1085,9 @@
 
 
 <h1 id="research">Research</h1>
-<p>My research focuses broadly on <strong>representation learning</strong>, with particular interest in learning robust and useful representations from structured and visual data.</p>
+<p>My current postdoctoral research focuses on <strong>3D computer vision and spatial perception</strong>, particularly geometry-aware 3D Gaussian Splatting. This direction builds on my established research in machine learning and robust graph representation learning.</p>
 <h2 id="graph-representation-learning">Graph Representation Learning</h2>
-<p>A major part of my research has focused on graph neural networks and graph contrastive learning.</p>
+<p>My doctoral and published research has focused on graph neural networks and graph contrastive learning.</p>
 <p>During my Ph.D., I investigated several challenges in self-supervised graph representation learning, including:</p>
 <ul>
 <li>graph data augmentation</li>
@@ -1045,28 +1098,28 @@
 </ul>
 <p>My Ph.D. thesis focused on essential techniques of graph contrastive learning for node classification.</p>
 <h3 id="current-graph-learning-work">Current Graph Learning Work</h3>
-<p>My current work in this direction includes <strong>AdNGCL</strong>, an adaptive graph contrastive learning framework that controls the exposure of negative samples during representation learning.</p>
+<p>My recent work in this direction includes <a href="https://arxiv.org/abs/2605.03076"><strong>AdNGCL</strong></a>, an adaptive graph contrastive learning framework that controls the exposure of negative samples during representation learning.</p>
 <p>The framework separates the negatives available to an anchor from those actively participating in the contrastive objective and uses adaptive scheduling to regulate their contribution during training.</p>
 <hr />
 <h2 id="3d-scene-representation">3D Scene Representation</h2>
-<p>My current research is also expanding toward <strong>3D scene representation and computer vision</strong>.</p>
+<p>My primary postdoctoral research direction is <strong>3D scene representation and computer vision</strong>, with a particular focus on geometric accuracy and spatial understanding.</p>
 <p>I am particularly interested in:</p>
 <ul>
-<li>3D Gaussian Splatting</li>
-<li>3D reconstruction</li>
-<li>neural rendering</li>
-<li>scene representation</li>
-<li>semantic 3D understanding</li>
-<li>representation learning for visual environments</li>
+<li>geometry-aware 3D Gaussian Splatting</li>
+<li>multi-view 3D reconstruction</li>
+<li>neural rendering and geometric evaluation</li>
+<li>camera geometry and RGB-D processing</li>
+<li>semantic object recovery and metric measurement</li>
+<li>spatial understanding and robotic perception</li>
 </ul>
 <h3 id="3d-gaussian-splatting">3D Gaussian Splatting</h3>
-<p>I am currently working with the 3D Gaussian Splatting pipeline from data preparation and camera reconstruction through model training, rendering, visualization, and quantitative evaluation.</p>
-<p>A longer-term objective is to investigate how learned semantic information can be incorporated into Gaussian-based scene representations.</p>
+<p>I investigate geometric inconsistencies in Gaussian-based scene representations and develop refinement strategies aimed at improving physical reliability while preserving visual rendering quality. My work includes multi-view RGB-D evaluation, metric-scale verification, geometric refinement, and semantic object recovery.</p>
+<p>A longer-term objective is to develop scene representations that support reliable object-level measurements, spatial relationships, and spatial reasoning for applications such as robotic perception.</p>
 <hr />
 <h2 id="research-direction">Research Direction</h2>
-<p>Although graph learning and 3D scene representation operate on different forms of data, both directions are connected by a common question:</p>
-<p><strong>How can we learn compact, robust, and useful representations of complex structured information?</strong></p>
-<p>My broader research interests include self-supervised learning, robust machine learning, multimodal learning, and intelligent systems.</p>
+<p>My long-term research direction is 3D computer vision, geometric scene understanding, and spatial perception. A central question guiding this research is:</p>
+<p><strong>How can we develop visually accurate and geometrically reliable 3D scene representations that support practical spatial understanding?</strong></p>
+<p>My prior expertise in graph learning, self-supervised learning, and robust machine learning provides a methodological foundation that I can draw on where it is relevant to these problems.</p>
 
 
 

@@ -13,10 +13,6 @@
       
       
       
-        <link rel="prev" href="../vanilla-3dgs/">
-      
-      
-        <link rel="next" href="../../graph-learning/">
       
       
         
@@ -27,7 +23,7 @@
     
     
       
-        <title>Feature 3DGS - Adnan Ali</title>
+        <title>Feature 3D Gaussian Splatting — From Motivation to Training and Inference - Adnan Ali</title>
       
     
     
@@ -49,6 +45,8 @@
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -102,7 +100,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Feature 3DGS
+              Feature 3D Gaussian Splatting — From Motivation to Training and Inference
             
           </span>
         </div>
@@ -230,12 +228,10 @@
   
   
   
-    
-  
   
     
     
-      <li class="md-tabs__item md-tabs__item--active">
+      <li class="md-tabs__item">
         <a href="../../" class="md-tabs__link">
           
   
@@ -264,6 +260,26 @@
 
       </a>
     </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../china/videos/" class="md-tabs__link">
+          
+  
+  
+  Life in China
+
+        </a>
+      </li>
+    
   
 
       
@@ -385,31 +401,26 @@
       
   
   
-    
   
   
-  
     
     
     
     
-      
-        
-        
       
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
@@ -427,7 +438,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
@@ -498,31 +509,26 @@
                 
   
   
-    
   
   
-  
     
     
     
     
       
       
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
         
           
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" checked>
-        
-          
-          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
             
   
   
@@ -540,7 +546,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4_3">
             <span class="md-nav__icon md-icon"></span>
             
@@ -594,649 +600,6 @@
     
   
     Fundamentals
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../vanilla-3dgs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Vanilla 3DGS
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature 3DGS
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Feature 3DGS
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#1-why-do-we-need-feature-3dgs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Why do we need Feature 3DGS?
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="1. Why do we need Feature 3DGS?">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#reading-path-after-this-section" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Reading path after this section
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#2-what-is-new-inside-one-gaussian" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. What is new inside one Gaussian?
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="2. What is new inside one Gaussian?">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#interactive-figure-explore-one-gaussian" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Interactive figure — Explore one Gaussian
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#3-where-does-sam-fit-in-the-frozen-2d-teacher" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. Where does SAM fit in? — The frozen 2D teacher
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="3. Where does SAM fit in? — The frozen 2D teacher">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#interactive-figure-see-exactly-where-sam-fits" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Interactive figure — See exactly where SAM fits
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#31-what-does-256-48-64-mean" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3.1 What does 256 × 48 × 64 mean?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#interactive-figure-select-a-channel-and-a-grid-cell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Interactive figure — Select a channel and a grid cell
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#32-channel-versus-vector-the-two-important-slices" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3.2 Channel versus vector: the two important slices
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#33-what-is-a-feature-vector-intuitively" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3.3 What is a feature vector, intuitively?
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#4-the-full-training-idea-first-see-the-entire-learning-loop" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. The full training idea — first see the entire learning loop
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="4. The full training idea — first see the entire learning loop">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#41-before-optimization" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4.1 Before optimization
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#42-what-happens-during-one-training-iteration" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4.2 What happens during one training iteration?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#43-compare-one-iteration-with-vanilla-3dgs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4.3 Compare one iteration with Vanilla 3DGS
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#5-how-are-features-rendered-alpha-compositing-of-vectors" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. How are features rendered? — Alpha compositing of vectors
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="5. How are features rendered? — Alpha compositing of vectors">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#51-a-three-channel-teaching-example" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.1 A three-channel teaching example
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#52-interactive-lab-change-alpha-depth-order-and-feature-values" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.2 Interactive lab: change alpha, depth order, and feature values
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#6-how-does-the-model-learn-these-vectors-feature-loss-and-gradients" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6. How does the model learn these vectors? — Feature loss and gradients
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="6. How does the model learn these vectors? — Feature loss and gradients">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#61-why-two-gaussians-receive-different-gradients" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6.1 Why two Gaussians receive different gradients
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#interactive-figure-perform-a-gradient-update-yourself" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Interactive figure — Perform a gradient update yourself
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#7-how-do-many-cameras-teach-one-gaussian-multi-view-feature-distillation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7. How do many cameras teach one Gaussian? — Multi-view feature distillation
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="7. How do many cameras teach one Gaussian? — Multi-view feature distillation">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#71-what-if-camera-a-and-b-disagree" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7.1 What if Camera A and B disagree?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#72-interactive-two-camera-chair-lesson" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7.2 Interactive two-camera chair lesson
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#8-when-does-learning-finish-the-trained-scene-not-a-collection-of-2d-predictions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        8. When does learning finish? — The trained scene, not a collection of 2D predictions
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="8. When does learning finish? — The trained scene, not a collection of 2D predictions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#81-what-did-the-model-learnand-what-did-it-not-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        8.1 What did the model learn—and what did it not learn?
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#9-after-training-what-can-we-do-with-the-learned-features" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        9. After training: what can we do with the learned features?
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="9. After training: what can we do with the learned features?">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#91-why-a-descriptor-is-not-a-segmentation-mask" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        9.1 Why a descriptor is not a segmentation mask
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="9.1 Why a descriptor is not a segmentation mask">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#911-what-does-a-mask-contain-numerically" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        9.1.1 What does a mask contain numerically?
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#92-pca-is-a-display-technique-not-an-object-identifier" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        9.2 PCA is a display technique, not an object identifier
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#10-now-examine-our-real-experiment-outputs-after-understanding-training" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10. Now examine our real experiment — outputs after understanding training
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="10. Now examine our real experiment — outputs after understanding training">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#101-start-with-the-photograph-and-its-teacher-feature-visualization" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10.1 Start with the photograph and its teacher feature visualization
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#102-look-inside-eight-individual-feature-channels" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10.2 Look inside eight individual feature channels
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#103-inspect-one-real-vector-and-compare-it-across-the-image" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10.3 Inspect one real vector and compare it across the image
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#104-explore-the-real-teacher-tensor-interactively" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10.4 Explore the real teacher tensor interactively
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#105-inspect-the-actual-learned-3d-gaussian-features" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10.5 Inspect the actual learned 3D Gaussian features
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#106-inspect-actual-gaussian-descriptor-values-and-opacity" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10.6 Inspect actual Gaussian descriptor values and opacity
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#11-reproduce-and-inspect-the-real-data-in-jupyterlab" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        11. Reproduce and inspect the real data in JupyterLab
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#12-final-understanding-explain-the-whole-loop-from-memory" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        12. Final understanding — explain the whole loop from memory
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="12. Final understanding — explain the whole loop from memory">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#five-self-check-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Five self-check questions
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#references-and-reproducibility" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        References and reproducibility
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../comparison.md" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Vanilla vs. Feature 3DGS
   
 
     
@@ -1372,6 +735,121 @@
   
 
       </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Life in China
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Life in China
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../china/videos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Useful Videos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../china/products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recommended Products
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
