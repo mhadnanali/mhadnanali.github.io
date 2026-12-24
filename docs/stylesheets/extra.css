@@ -1,0 +1,20 @@
+/* Keep the complete desktop sidebar visible alongside navigation tabs. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--lifted > .md-nav__list > .md-nav__item {
+    display: block;
+  }
+  /* Indent the visible notebook hierarchy instead of flattening it. */
+  [dir=ltr] .md-nav--lifted > .md-nav__list > .md-nav__item > .md-nav:not(.md-nav--secondary) {
+    margin-left: .6rem;
+  }
+  [dir=rtl] .md-nav--lifted > .md-nav__list > .md-nav__item > .md-nav:not(.md-nav--secondary) {
+    margin-right: .6rem;
+  }
+  /* Avoid the active tab's sticky shadow obscuring preceding menu items. */
+  .md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link {
+    position: static;
+    box-shadow: none;
+    margin-top: .625em;
+    background: transparent;
+  }
+}

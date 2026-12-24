@@ -21,6 +21,9 @@ markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
 
+extra_css:
+  - stylesheets/extra.css
+
 extra_javascript:
   - javascripts/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
@@ -39,3 +42,6 @@ nav:
       - Research Computing: notes/research-computing/index.md
       - Chinese Learning: notes/chinese-learning/index.md
   - About: about.md
+  - Life in China:
+      - Useful Videos: china/videos.md
+      - Recommended Products: china/products.md

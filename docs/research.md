@@ -1,10 +1,10 @@
 # Research
 
-My research focuses broadly on **representation learning**, with particular interest in learning robust and useful representations from structured and visual data.
+My current postdoctoral research focuses on **3D computer vision and spatial perception**, particularly geometry-aware 3D Gaussian Splatting. This direction builds on my established research in machine learning and robust graph representation learning.
 
 ## Graph Representation Learning
 
-A major part of my research has focused on graph neural networks and graph contrastive learning.
+My doctoral and published research has focused on graph neural networks and graph contrastive learning.
 
 During my Ph.D., I investigated several challenges in self-supervised graph representation learning, including:
 
@@ -18,7 +18,7 @@ My Ph.D. thesis focused on essential techniques of graph contrastive learning fo
 
 ### Current Graph Learning Work
 
-My current work in this direction includes **AdNGCL**, an adaptive graph contrastive learning framework that controls the exposure of negative samples during representation learning.
+My recent work in this direction includes [**AdNGCL**](https://arxiv.org/abs/2605.03076), an adaptive graph contrastive learning framework that controls the exposure of negative samples during representation learning.
 
 The framework separates the negatives available to an anchor from those actively participating in the contrastive objective and uses adaptive scheduling to regulate their contribution during training.
 
@@ -26,29 +26,29 @@ The framework separates the negatives available to an anchor from those actively
 
 ## 3D Scene Representation
 
-My current research is also expanding toward **3D scene representation and computer vision**.
+My primary postdoctoral research direction is **3D scene representation and computer vision**, with a particular focus on geometric accuracy and spatial understanding.
 
 I am particularly interested in:
 
-- 3D Gaussian Splatting
-- 3D reconstruction
-- neural rendering
-- scene representation
-- semantic 3D understanding
-- representation learning for visual environments
+- geometry-aware 3D Gaussian Splatting
+- multi-view 3D reconstruction
+- neural rendering and geometric evaluation
+- camera geometry and RGB-D processing
+- semantic object recovery and metric measurement
+- spatial understanding and robotic perception
 
 ### 3D Gaussian Splatting
 
-I am currently working with the 3D Gaussian Splatting pipeline from data preparation and camera reconstruction through model training, rendering, visualization, and quantitative evaluation.
+I investigate geometric inconsistencies in Gaussian-based scene representations and develop refinement strategies aimed at improving physical reliability while preserving visual rendering quality. My work includes multi-view RGB-D evaluation, metric-scale verification, geometric refinement, and semantic object recovery.
 
-A longer-term objective is to investigate how learned semantic information can be incorporated into Gaussian-based scene representations.
+A longer-term objective is to develop scene representations that support reliable object-level measurements, spatial relationships, and spatial reasoning for applications such as robotic perception.
 
 ---
 
 ## Research Direction
 
-Although graph learning and 3D scene representation operate on different forms of data, both directions are connected by a common question:
+My long-term research direction is 3D computer vision, geometric scene understanding, and spatial perception. A central question guiding this research is:
 
-**How can we learn compact, robust, and useful representations of complex structured information?**
+**How can we develop visually accurate and geometrically reliable 3D scene representations that support practical spatial understanding?**
 
-My broader research interests include self-supervised learning, robust machine learning, multimodal learning, and intelligent systems.
+My prior expertise in graph learning, self-supervised learning, and robust machine learning provides a methodological foundation that I can draw on where it is relevant to these problems.

@@ -16,15 +16,15 @@ For citation counts and the most up-to-date publication record, see my [Google S
 [DOI](https://doi.org/10.1109/TCE.2025.3649554)
 
 **End-to-End Multimedia Protection for Consumer-Centric Digital Twins via Blockchain and Hardware-Rooted Trust**  
-Farooq Ahmed, Teng Zhou, **Adnan Ali**, et al.  
-*IEEE Transactions on Consumer Electronics*, 73(1), 1101–1112, 2026.  
+Farooq Ahmed, Teng Zhou, **Adnan Ali**, T. H. H. Aldhyani, Ali Kashif Bashir, and N. Alzaben  
+*IEEE Transactions on Consumer Electronics*, 72(2), 4163–4174, 2026.  
 [DOI](https://doi.org/10.1109/TCE.2026.3670380)
 
 ### 2025
 
 **From Overfitting to Robustness: Quantity, Quality, and Variety Oriented Negative Sample Selection in Graph Contrastive Learning**  
 **Adnan Ali**, Jinlong Li, Huanhuan Chen, and Ali Kashif Bashir  
-*Applied Soft Computing*, 112672, 2025.  
+*Applied Soft Computing*, 170, 112672, 2025.  
 [DOI](https://doi.org/10.1016/j.asoc.2024.112672)
 
 ### 2024
@@ -97,8 +97,26 @@ In *Intelligent Technologies and Applications*, Springer, Singapore, pp. 560–5
 
 ---
 
+## Preprints
+
+### 2026
+
+**AdNGCL: Adaptive Negative Scheduling for Graph Contrastive Learning**  
+**Adnan Ali**, Jinlong Li, Syed Muhammad Israr, Guanghua Yang, Ali Kashif Bashir, and Mohammed Ameen  
+*arXiv preprint*, arXiv:2605.03076, 2026.  
+[arXiv](https://arxiv.org/abs/2605.03076)
+
+### 2025
+
+**A Binary Classification Social Network Dataset for Graph Machine Learning**  
+**Adnan Ali**, Jinlong Li, Huanhuan Chen, and A. B. A. Ajlouni  
+*arXiv preprint*, arXiv:2503.02397, 2025.  
+[arXiv](https://arxiv.org/abs/2503.02397)
+
+---
+
 ## Publication Profile
 
 My published work has developed from earlier research on **vehicular delay-tolerant networks, security, natural-language understanding, and social-network analysis** toward a stronger focus on **graph representation learning and graph contrastive learning**.
 
-My recent first-author work investigates adaptive data augmentation, negative sample selection, robustness, and stability in graph contrastive learning.
+My recent first-author publications investigate adaptive data augmentation, negative sample selection, robustness, and stability in graph contrastive learning. My current postdoctoral research focuses on geometry-aware 3D Gaussian Splatting and spatial perception.

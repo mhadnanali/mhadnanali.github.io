@@ -1,14 +1,14 @@
 # Adnan Ali, Ph.D.
 
-### Researcher
+### Postdoctoral Researcher
 
-**Graph Learning · Representation Learning · 3D Scene Representation**
+**3D Computer Vision · Spatial Perception · Machine Learning**
 
-I am a researcher working on **machine learning and representation learning for structured and visual data**.
+I am a postdoctoral researcher at **Jinan University, Zhuhai Campus, China**, working on 3D computer vision and machine learning.
 
-My established research focuses on **graph neural networks, graph contrastive learning, self-supervised learning, adaptive data augmentation, negative sample selection, and robust representation learning**.
+My current research focuses on **geometry-aware 3D Gaussian Splatting (3DGS)** for physically reliable scene reconstruction, object-level measurement, and spatial understanding, with potential applications in robotic perception.
 
-My current research is expanding toward **3D scene representation and computer vision**, particularly **3D Gaussian Splatting (3DGS)** and its extension toward semantic 3D understanding.
+My doctoral research established a foundation in **graph neural networks, graph contrastive learning, self-supervised learning, and robust representation learning**.
 
 [Research](research.md){ .md-button .md-button--primary }
 [Publications](publications.md){ .md-button }
@@ -20,9 +20,9 @@ My current research is expanding toward **3D scene representation and computer v
 
 ### Graph Representation Learning
 
-My research in graph learning investigates how useful and robust representations can be learned from graph-structured data through self-supervised and contrastive learning.
+My doctoral and published research in graph learning investigates how useful and robust representations can be learned from graph-structured data through self-supervised and contrastive learning.
 
-Current and previous topics include:
+Established research topics include:
 
 - Graph Contrastive Learning
 - Graph Neural Networks
@@ -37,16 +37,16 @@ Current and previous topics include:
 
 ### 3D Scene Representation
 
-I am currently exploring **3D Gaussian Splatting** as an efficient representation for 3D reconstruction, rendering, and scene understanding.
+My current postdoctoral research investigates **3D Gaussian Splatting** for accurate 3D reconstruction and spatial understanding, with a focus on improving geometric reliability while preserving visual rendering quality.
 
 My current work includes:
 
-- 3D Gaussian Splatting
-- 3D Reconstruction
-- COLMAP-based Scene Preparation
-- Rendering and Visualization
-- Reconstruction Evaluation
-- Semantic 3D Representation
+- Geometry-Aware 3D Gaussian Splatting
+- Multi-View 3D Reconstruction
+- Camera Geometry and RGB-D Processing
+- Rendering and Geometric Evaluation
+- Semantic Object Recovery and Metric Measurement
+- Spatial Scene Understanding and Robotic Perception
 
 [Explore 3D Research →](research.md)
 
@@ -73,7 +73,7 @@ The notes primarily serve as a reference for myself, but I publish them openly s
 
 ## Publications
 
-My research publications cover graph contrastive learning, graph representation learning, machine learning, social-network analysis, security, and intelligent systems.
+My publication record includes 11 journal articles (nine as first author), conference papers, and preprints covering graph contrastive learning, graph representation learning, machine learning, social-network analysis, security, and intelligent systems.
 
 [View Publications →](publications.md)
 
@@ -81,7 +81,7 @@ My research publications cover graph contrastive learning, graph representation 
 
 ## About Me
 
-I received my Ph.D. in Computer Science and Technology from the **University of Science and Technology of China (USTC)**.
+I received my Ph.D. in Computer Science and Technology from the **University of Science and Technology of China (USTC)** in 2026, supported by the CAS-TWAS Fellowship. Before my doctoral studies, I taught university-level computing courses in Pakistan for more than three years.
 
 Beyond research, I am continuing to improve my Mandarin Chinese and maintain this website as both an academic profile and an evolving record of what I learn.
 
